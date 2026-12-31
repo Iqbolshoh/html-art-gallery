@@ -127,7 +127,7 @@
 
 ## 📂 Fayl Tuzilmasi
 ```bash 
-art-masterpiece-gallery/
+html-art-gallery/
 │
 ├── index.html # Asosiy HTML fayl
 ├── style.css # Stil va animatsiyalar
