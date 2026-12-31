@@ -142,10 +142,10 @@ art-masterpiece-gallery/
 
 ```bash
 # 1. Repositoryni klonlash
-git clone https://github.com/Iqbolshoh/art-masterpiece-gallery.git
+git clone https://github.com/Iqbolshoh/html-art-gallery.git
 ```
 ##  2. Papkaga o'tish
-cd art-masterpiece-gallery
+cd html-art-gallery
 
 ## 3. index.html ni brauzerda ochish
 open index.html
@@ -160,7 +160,7 @@ git add .
 git commit -m "Initial commit: Durdona Gallery landing page"
 
 ## 2. Remote qo'shish
-git remote add origin https://github.com/Iqbolshoh/art-masterpiece-gallery.git
+git remote add origin https://github.com/Iqbolshoh/html-art-gallery.git
 
 ## 3. Push qilish
 git branch -M main
