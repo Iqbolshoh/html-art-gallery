@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Buxoro xotirasi">
+<title>Buxoro xotirasi</title>
+<defs><linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2a5e"/><stop offset="0.6" stop-color="#a0567a"/><stop offset="1" stop-color="#f3a86b"/></linearGradient></defs>
+<rect width="600" height="450" fill="url(#d)"/><path d="M270 80 h60 l12 330 h-84z" fill="#b5835a"/><rect x="262.0" y="110" width="76.0" height="6" fill="#8a5d3b"/><rect x="262.6" y="155" width="74.8" height="6" fill="#8a5d3b"/><rect x="263.2" y="200" width="73.6" height="6" fill="#8a5d3b"/><rect x="263.8" y="245" width="72.4" height="6" fill="#8a5d3b"/><rect x="264.4" y="290" width="71.2" height="6" fill="#8a5d3b"/><rect x="265.0" y="335" width="70.0" height="6" fill="#8a5d3b"/><rect x="265.6" y="380" width="68.8" height="6" fill="#8a5d3b"/><rect x="262" y="60" width="76" height="26" fill="#8a5d3b"/><path d="M262 60 q38 -34 76 0z" fill="#1f7a8c"/><path d="M0 360 h600 v90 h-600z" fill="#5a3b2a"/><path d="M60 360 v-60 a45 45 0 0 1 90 0 v60z M450 360 v-70 a50 50 0 0 1 100 0 v70z" fill="#7a5238"/>
+</svg>

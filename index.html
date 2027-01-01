@@ -27,11 +27,11 @@
                 <li><a href="#artists" class="nav-link">Rassomlar</a></li>
                 <li><a href="#contact" class="nav-link">Aloqa</a></li>
             </ul>
-            <div class="hamburger" id="hamburger">
+            <button type="button" class="hamburger" id="hamburger" aria-label="Menyuni ochish" aria-controls="navMenu" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </div>
 </nav>
@@ -129,11 +129,13 @@
             <p>Galereyamizdagi eng mashhur asarlar</p>
         </div>
         <div class="artworks-filter">
-            <button class="filter-btn active" data-filter="all">Barchasi</button>
-            <button class="filter-btn" data-filter="painting">Rasm</button>
-            <button class="filter-btn" data-filter="sculpture">Haykal</button>
-            <button class="filter-btn" data-filter="miniature">Miniatyura</button>
-            <button class="filter-btn" data-filter="calligraphy">Xattotlik</button>
+            <button type="button" class="filter-btn active" data-filter="all">Barchasi</button>
+            <button type="button" class="filter-btn" data-filter="painting">Rasm</button>
+            <button type="button" class="filter-btn" data-filter="sculpture">Haykal</button>
+            <button type="button" class="filter-btn" data-filter="miniature">Miniatyura</button>
+            <button type="button" class="filter-btn" data-filter="calligraphy">Xattotlik</button>
+            <button type="button" class="filter-btn" data-filter="graphics">Grafika</button>
+            <button type="button" class="filter-btn" data-filter="applied">Amaliy san'at</button>
         </div>
         <div class="artworks-grid" id="artworksGrid">
             <!-- Artworks will be injected via JS -->
@@ -242,7 +244,7 @@
                 </div>
             </div>
             <div class="contact-form">
-                <form id="contactForm">
+                <form id="contactForm" novalidate>
                     <div class="form-group">
                         <input type="text" id="name" placeholder="Ismingiz" required>
                     </div>
@@ -258,7 +260,7 @@
                     <button type="submit" class="btn btn-primary w-100">
                         <i class="fas fa-paper-plane"></i> Yuborish
                     </button>
-                    <div id="formMessage" class="form-message"></div>
+                    <div id="formMessage" class="form-message" role="status"></div>
                 </form>
             </div>
         </div>
@@ -286,17 +288,34 @@
             <div class="footer-newsletter">
                 <h4>Yangiliklardan xabardor bo'ling</h4>
                 <p>Yangi ko'rgazmalar va voqealar haqida birinchi bo'lib bilib oling</p>
-                <div class="newsletter-form">
-                    <input type="email" placeholder="Email manzilingiz">
-                    <button><i class="fas fa-paper-plane"></i></button>
-                </div>
+                <form class="newsletter-form" id="newsletterForm" novalidate>
+                    <input type="email" id="newsletterEmail" placeholder="Email manzilingiz" aria-label="Email manzilingiz" required>
+                    <button type="submit" aria-label="Obuna bo'lish"><i class="fas fa-paper-plane"></i></button>
+                </form>
+                <div id="newsletterMessage" class="form-message" role="status"></div>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2025 Durdona Gallery. Barcha huquqlar himoyalangan.</p>
+            <p>&copy; <span id="year">2025</span> Durdona Gallery. Barcha huquqlar himoyalangan.</p>
         </div>
     </div>
 </footer>
+
+<!-- Artwork modal -->
+<div class="modal" id="artModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <button type="button" class="modal-close" id="modalClose" aria-label="Yopish">&times;</button>
+    <div class="modal-content">
+        <img class="modal-image" id="modalImage" alt="">
+        <div class="modal-info">
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <p class="modal-artist" id="modalArtist"></p>
+            <div class="modal-meta" id="modalMeta"></div>
+            <p class="modal-desc" id="modalDesc"></p>
+            <div class="modal-price" id="modalPrice"></div>
+            <a href="#contact" class="modal-buy" id="modalBuy"><i class="fas fa-envelope"></i> Asar haqida so'rash</a>
+        </div>
+    </div>
+</div>
 
 <script src="script.js"></script>
 </body>
