@@ -167,7 +167,14 @@ body {
     display: none;
     flex-direction: column;
     cursor: pointer;
+    background: none;
+    border: none;
+    padding: 4px;
 }
+
+.hamburger.active span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
 
 .hamburger span {
     width: 25px;
@@ -485,7 +492,7 @@ body {
 
 .categories-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
     gap: 30px;
 }
 
@@ -979,10 +986,95 @@ body {
 }
 
 .modal-buy {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     background: #8b5cf6;
     color: white;
     border: none;
     padding: 12px 28px;
     border-radius: 30px;
     cursor: pointer;
+    text-decoration: none;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    line-height: 1;
+}
+
+.modal-meta {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    color: #666;
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+}
+
+.modal-content {
+    max-height: 92vh;
+    overflow-y: auto;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+/* ========== JS STATES ========== */
+.artwork-card.hidden {
+    display: none;
+}
+
+.artwork-card:focus-visible,
+.category-card:focus-visible {
+    outline: 3px solid #d946ef;
+    outline-offset: 3px;
+}
+
+.artwork-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.artwork-year {
+    color: #999;
+    font-size: 0.8rem;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #666;
+    padding: 40px 0;
+}
+
+.testimonial-stars {
+    color: #f59e0b;
+    margin-bottom: 16px;
+}
+
+.footer-newsletter .form-message {
+    font-size: 0.85rem;
+}
+
+.navbar.scrolled {
+    padding: 10px 0;
+}
+
+@media (max-width: 480px) {
+    .artworks-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-wrapper {
+        padding: 24px 18px;
+    }
+    .hero-content h1 {
+        font-size: 2.4rem;
+    }
+    .hero-stats {
+        gap: 24px;
+    }
 }

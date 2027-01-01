@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Bismillah">
+<title>Bismillah</title>
+<defs><linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf1d9"/><stop offset="1" stop-color="#ead3a2"/></linearGradient></defs>
+<rect width="600" height="450" fill="url(#p)"/><rect x="40" y="40" width="520" height="370" fill="none" stroke="#b08a4a" stroke-width="4" rx="12"/><path d="M90 260 C160 140 220 330 300 220 S430 140 510 240" fill="none" stroke="#1a1a2e" stroke-width="14" stroke-linecap="round"/><path d="M130 300 C200 280 260 310 330 290 S450 270 480 300" fill="none" stroke="#1a1a2e" stroke-width="6" stroke-linecap="round"/><path d="M210 170 v-70 M260 180 v-90 M380 170 v-60" stroke="#1a1a2e" stroke-width="10" stroke-linecap="round"/><circle cx="180" cy="330" r="7" fill="#c0392b"/><circle cx="300" cy="335" r="7" fill="#c0392b"/><circle cx="420" cy="200" r="7" fill="#c0392b"/>
+</svg>
