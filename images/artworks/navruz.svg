@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Navro'z bayrami">
-<title>Navro'z bayrami</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Navröz bayrami">
+<title>Navröz bayrami</title>
 <defs></defs>
 <rect width="600" height="450" fill="#7a1f2b"/><rect x="30" y="30" width="540" height="390" fill="#f3e3c3" stroke="#d4a24c" stroke-width="10"/><rect x="55" y="55" width="490" height="340" fill="#9fc9a8"/><path d="M55 300 H545 V395 H55z" fill="#6f9f6b"/><circle cx="90" cy="90" r="9" fill="#f7a8c8"/><circle cx="140" cy="120" r="9" fill="#f7a8c8"/><circle cx="480" cy="95" r="9" fill="#f7a8c8"/><circle cx="520" cy="140" r="9" fill="#f7a8c8"/><circle cx="110" cy="160" r="9" fill="#f7a8c8"/><circle cx="460" cy="170" r="9" fill="#f7a8c8"/><circle cx="170" cy="215" r="18" fill="#f1c7a0"/><path d="M140 330 L170 235 L200 330z" fill="#d946ef"/><path d="M130 250 L210 250" stroke="#d946ef" stroke-width="8" stroke-linecap="round"/><circle cx="300" cy="215" r="18" fill="#f1c7a0"/><path d="M270 330 L300 235 L330 330z" fill="#1f7a8c"/><path d="M260 250 L340 250" stroke="#1f7a8c" stroke-width="8" stroke-linecap="round"/><circle cx="430" cy="215" r="18" fill="#f1c7a0"/><path d="M400 330 L430 235 L460 330z" fill="#f59e0b"/><path d="M390 250 L470 250" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/><ellipse cx="300" cy="360" rx="70" ry="18" fill="#3a2a1a"/><path d="M240 360 q60 50 120 0z" fill="#5a3a22"/>
 </svg>

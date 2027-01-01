@@ -14,18 +14,18 @@ const CATEGORY_LABELS = {
 };
 
 const artworks = [
-    { id: 1, title: 'Samarqand tongi', artist: 'Aziza Karimova', category: 'painting', image: 'samarkand-dawn', price: 2500, year: 2023, size: '100 × 80 sm', technique: 'Kanvas, moy', desc: "Registon ustida tong otishi: moviy gumbazlar quyoshning ilk nurlarida pushti va oltin ranglarga bo'yaladi." },
-    { id: 2, title: "Buyuk ipak yo'li", artist: 'Bekzod Rahimov', category: 'painting', image: 'silk-road', price: 3800, year: 2022, size: '120 × 90 sm', technique: 'Kanvas, akril', desc: "Qum barxanlari orasidan o'tayotgan karvon — qadimiy savdo yo'lining jimjit va issiq kechasi." },
-    { id: 3, title: 'Temur tafakkurda', artist: 'Jasur Aminov', category: 'sculpture', image: 'timur-thinking', price: 5200, year: 2021, size: '65 × 40 × 35 sm', technique: 'Marmar', desc: "Sarkardaning o'yga tolgan qiyofasi. Oq marmardan qo'lda yo'nilgan byust, yog'och poydevorda." },
-    { id: 4, title: "Navro'z bayrami", artist: 'Olimjon Usmonov', category: 'miniature', image: 'navruz', price: 1800, year: 2024, size: '40 × 30 sm', technique: "Qog'oz, guash, oltin suv", desc: "Sumalak qozoni atrofida raqsga tushgan qizlar. Hirot maktabi an'analarida ishlangan miniatyura." },
-    { id: 5, title: 'Bismillah', artist: 'Muhammadali Mirzayev', category: 'calligraphy', image: 'bismillah', price: 4500, year: 2020, size: '70 × 50 sm', technique: "Qo'lda ishlangan qog'oz, siyoh", desc: "Suls xatida bitilgan kompozitsiya. Har bir harf bir nafasda, qamish qalam bilan yozilgan." },
-    { id: 6, title: 'Buxoro xotirasi', artist: 'Zarina Qosimova', category: 'painting', image: 'bukhara-memory', price: 2200, year: 2023, size: '90 × 70 sm', technique: 'Kanvas, moy', desc: "Shom paytidagi Minorai Kalon. Rassom bolaligidagi Buxoro kechalarini xotiradan chizgan." },
-    { id: 7, title: 'Zamonaviy shahar', artist: "Dilmurod To'xtayev", category: 'painting', image: 'modern-city', price: 1900, year: 2024, size: '100 × 100 sm', technique: 'Kanvas, akril', desc: "Tungi Toshkent geometriyasi: binafsha bloklar va minglab yonib turgan derazalar." },
-    { id: 8, title: 'Anor', artist: 'Gulnora Saidova', category: 'painting', image: 'pomegranate', price: 1500, year: 2022, size: '60 × 50 sm', technique: 'Kanvas, moy', desc: "Klassik natyurmort: yorilgan anor — mo'l-ko'lchilik va oila ramzi." },
-    { id: 9, title: 'Alpomish', artist: 'Sardor Mahmudov', category: 'sculpture', image: 'alpomish', price: 6000, year: 2021, size: '180 × 60 × 50 sm', technique: 'Bronza', desc: "Dostondagi botirning kamon tortgan lahzasi. Bronzadan quyilgan, cheklangan nusxa (3 dona)." },
-    { id: 10, title: 'Chimyon chiziqlari', artist: 'Nilufar Ergasheva', category: 'graphics', image: 'mountain-lines', price: 900, year: 2024, size: '50 × 40 sm', technique: "Qog'oz, tush", desc: "Chimyon tog'lari bir nechta ingichka chiziqda. Minimalistik grafika seriyasidan." },
-    { id: 11, title: 'Rishton lagani', artist: 'Akmal Nazarov', category: 'applied', image: 'rishtan-plate', price: 750, year: 2023, size: 'Diametri 42 sm', technique: 'Sopol, ishqor sir', desc: "Rishton ustalarining ko'k-moviy naqshlari. Qo'lda chizilgan va pishirilgan lagan." },
-    { id: 12, title: "Shoirlar bog'i", artist: 'Olimjon Usmonov', category: 'miniature', image: 'poets-garden', price: 2100, year: 2022, size: '45 × 35 sm', technique: "Qog'oz, guash", desc: "Bog'da gilam ustida suhbatlashayotgan ikki shoir. Nafis chegara naqshlari bilan." }
+    { id: 1, title: 'Samarqand tongi', artist: 'Aziza Karimova', category: 'painting', image: 'samarkand-dawn', price: 2500, year: 2023, size: '100 × 80 sm', technique: 'Kanvas, moy', desc: "Registon ustida tong otişi: moviy gumbazlar quyoşning ilk nurlarida puşti va oltin ranglarga böyaladi." },
+    { id: 2, title: "Buyuk ipak yöli", artist: 'Bekzod Rahimov', category: 'painting', image: 'silk-road', price: 3800, year: 2022, size: '120 × 90 sm', technique: 'Kanvas, akril', desc: "Qum barxanlari orasidan ötayotgan karvon — qadimiy savdo yölining jimjit va issiq keçasi." },
+    { id: 3, title: 'Temur tafakkurda', artist: 'Jasur Aminov', category: 'sculpture', image: 'timur-thinking', price: 5200, year: 2021, size: '65 × 40 × 35 sm', technique: 'Marmar', desc: "Sarkardaning öyga tolgan qiyofasi. Oq marmardan qölda yönilgan byust, yoğoç poydevorda." },
+    { id: 4, title: "Navröz bayrami", artist: 'Olimjon Usmonov', category: 'miniature', image: 'navruz', price: 1800, year: 2024, size: '40 × 30 sm', technique: "Qoğoz, guaş, oltin suv", desc: "Sumalak qozoni atrofida raqsga tuşgan qizlar. Hirot maktabi an'analarida işlangan miniatyura." },
+    { id: 5, title: 'Bismillah', artist: 'Muhammadali Mirzayev', category: 'calligraphy', image: 'bismillah', price: 4500, year: 2020, size: '70 × 50 sm', technique: "Qölda işlangan qoğoz, siyoh", desc: "Suls xatida bitilgan kompozitsiya. Har bir harf bir nafasda, qamiş qalam bilan yozilgan." },
+    { id: 6, title: 'Buxoro xotirasi', artist: 'Zarina Qosimova', category: 'painting', image: 'bukhara-memory', price: 2200, year: 2023, size: '90 × 70 sm', technique: 'Kanvas, moy', desc: "Şom paytidagi Minorai Kalon. Rassom bolaligidagi Buxoro keçalarini xotiradan çizgan." },
+    { id: 7, title: 'Zamonaviy şahar', artist: "Dilmurod To'xtayev", category: 'painting', image: 'modern-city', price: 1900, year: 2024, size: '100 × 100 sm', technique: 'Kanvas, akril', desc: "Tungi Toşkent geometriyasi: binafşa bloklar va minglab yonib turgan derazalar." },
+    { id: 8, title: 'Anor', artist: 'Gulnora Saidova', category: 'painting', image: 'pomegranate', price: 1500, year: 2022, size: '60 × 50 sm', technique: 'Kanvas, moy', desc: "Klassik natyurmort: yorilgan anor — möl-kölçilik va oila ramzi." },
+    { id: 9, title: 'Alpomiş', artist: 'Sardor Mahmudov', category: 'sculpture', image: 'alpomish', price: 6000, year: 2021, size: '180 × 60 × 50 sm', technique: 'Bronza', desc: "Dostondagi botirning kamon tortgan lahzasi. Bronzadan quyilgan, çeklangan nusxa (3 dona)." },
+    { id: 10, title: 'Çimyon çiziqlari', artist: 'Nilufar Ergasheva', category: 'graphics', image: 'mountain-lines', price: 900, year: 2024, size: '50 × 40 sm', technique: "Qoğoz, tuş", desc: "Çimyon toğlari bir neçta ingiçka çiziqda. Minimalistik grafika seriyasidan." },
+    { id: 11, title: 'Rişton lagani', artist: 'Akmal Nazarov', category: 'applied', image: 'rishtan-plate', price: 750, year: 2023, size: 'Diametri 42 sm', technique: 'Sopol, işqor sir', desc: "Rişton ustalarining kök-moviy naqşlari. Qölda çizilgan va pişirilgan lagan." },
+    { id: 12, title: "Şoirlar boği", artist: 'Olimjon Usmonov', category: 'miniature', image: 'poets-garden', price: 2100, year: 2022, size: '45 × 35 sm', technique: "Qoğoz, guaş", desc: "Boğda gilam ustida suhbatlaşayotgan ikki şoir. Nafis çegara naqşlari bilan." }
 ];
 
 const categories = [
@@ -38,22 +38,22 @@ const categories = [
 ];
 
 const exhibitions = [
-    { date: '2027-03-15', title: "Zamonaviy o'zbek san'ati", location: 'Toshkent, Durdona Gallery', time: '18:00', desc: "30 dan ortiq yosh rassomlarning yangi asarlari bir zalda." },
-    { date: '2027-04-05', title: 'Miniatyura kechasi', location: 'Samarqand, Registon', time: '19:00', desc: "Usta sinfi va Hirot maktabi miniatyuralari ko'rgazmasi." },
-    { date: '2027-04-20', title: 'Haykaltaroshlik festivali', location: 'Buxoro, Labi hovuz', time: '10:00', desc: "Ochiq osmon ostida jonli haykaltaroshlik va bronza asarlar." }
+    { date: '2027-03-15', title: "Zamonaviy özbek san'ati", location: 'Toşkent, Durdona Gallery', time: '18:00', desc: "30 dan ortiq yoş rassomlarning yangi asarlari bir zalda." },
+    { date: '2027-04-05', title: 'Miniatyura keçasi', location: 'Samarqand, Registon', time: '19:00', desc: "Usta sinfi va Hirot maktabi miniatyuralari körgazmasi." },
+    { date: '2027-04-20', title: 'Haykaltaroşlik festivali', location: 'Buxoro, Labi hovuz', time: '10:00', desc: "Oçiq osmon ostida jonli haykaltaroşlik va bronza asarlar." }
 ];
 
 const artists = [
     { name: 'Aziza Karimova', specialty: 'Rassom', experience: '20 yil', icon: 'fa-paintbrush', desc: "Samarqand manzaralari va me'moriy yodgorliklar ustasi." },
     { name: 'Zarina Qosimova', specialty: 'Rassom', experience: '15 yil', icon: 'fa-palette', desc: "Buxoro mavzusidagi impressionistik asarlar muallifi." },
-    { name: 'Jasur Aminov', specialty: 'Haykaltarosh', experience: '15 yil', icon: 'fa-monument', desc: "Marmar va bronza bilan ishlaydi, tarixiy obrazlar yaratadi." },
-    { name: 'Olimjon Usmonov', specialty: 'Miniatyura ustasi', experience: '30+ yil', icon: 'fa-feather', desc: "Hirot va Buxoro miniatyura maktabi an'analarining davomchisi." }
+    { name: 'Jasur Aminov', specialty: 'Haykaltaroş', experience: '15 yil', icon: 'fa-monument', desc: "Marmar va bronza bilan işlaydi, tarixiy obrazlar yaratadi." },
+    { name: 'Olimjon Usmonov', specialty: 'Miniatyura ustasi', experience: '30+ yil', icon: 'fa-feather', desc: "Hirot va Buxoro miniatyura maktabi an'analarining davomçisi." }
 ];
 
 const testimonials = [
-    { text: "Durdona galereyasidagi asarlar hayratlanarli. Har bir tashrifimda yangi kashfiyot qilaman.", name: 'Dilnoza Rahimova', role: "San'atshunos" },
-    { text: "O'zbekistonning eng yaxshi zamonaviy san'at galereyalaridan biri. Rassomlar tanlovi ajoyib.", name: 'Timur Qosimov', role: 'Kolleksioner' },
-    { text: "Miniatyura usta sinfida qatnashdim — ustozlar juda sabrli va bilimli. Albatta yana kelaman.", name: 'Madina Yusupova', role: 'Talaba' }
+    { text: "Durdona galereyasidagi asarlar hayratlanarli. Har bir taşrifimda yangi kaşfiyot qilaman.", name: 'Dilnoza Rahimova', role: "San'atşunos" },
+    { text: "Özbekistonning eng yaxşi zamonaviy san'at galereyalaridan biri. Rassomlar tanlovi ajoyib.", name: 'Timur Qosimov', role: 'Kolleksioner' },
+    { text: "Miniatyura usta sinfida qatnaşdim — ustozlar juda sabrli va bilimli. Albatta yana kelaman.", name: 'Madina Yusupova', role: 'Talaba' }
 ];
 
 const MONTHS = ['Yan', 'Fev', 'Mar', 'Apr', 'May', 'Iyun', 'Iyul', 'Avg', 'Sen', 'Okt', 'Noy', 'Dek'];
@@ -118,7 +118,7 @@ function renderArtworks() {
         card.append(media, body);
         return card;
     }));
-    const empty = el('p', 'empty-state', "Bu yo'nalishda hozircha asar yo'q.");
+    const empty = el('p', 'empty-state', "Bu yönalişda hozirça asar yöq.");
     empty.id = 'artworksEmpty';
     empty.hidden = true;
     grid.append(empty);
@@ -284,7 +284,7 @@ function initModal() {
         closeModal();
         const message = $('#message');
         if (title && !message.value.trim()) {
-            message.value = `Assalomu alaykum! "${title}" asari haqida batafsil ma'lumot olmoqchiman.`;
+            message.value = `Assalomu alaykum! "${title}" asari haqida batafsil ma'lumot olmoqçiman.`;
         }
         lastFocused = null;
         setTimeout(() => $('#name').focus({ preventScroll: true }), 400);
@@ -301,7 +301,7 @@ function initNavigation() {
         menu.classList.toggle('active', open);
         hamburger.classList.toggle('active', open);
         hamburger.setAttribute('aria-expanded', String(open));
-        hamburger.setAttribute('aria-label', open ? 'Menyuni yopish' : 'Menyuni ochish');
+        hamburger.setAttribute('aria-label', open ? 'Menyuni yopiş' : 'Menyuni oçiş');
     };
 
     hamburger.addEventListener('click', () => setMenu(!menu.classList.contains('active')));
@@ -386,12 +386,12 @@ function initContactForm() {
         const message = $('#message').value.trim();
 
         if (name.length < 2) return showMessage(box, 'error', 'Iltimos, ismingizni kiriting.');
-        if (!EMAIL_RE.test(email)) return showMessage(box, 'error', "Email manzil noto'g'ri.");
-        if (phone && !/^\+?[\d\s()-]{7,20}$/.test(phone)) return showMessage(box, 'error', "Telefon raqam noto'g'ri.");
+        if (!EMAIL_RE.test(email)) return showMessage(box, 'error', "Email manzil notöğri.");
+        if (phone && !/^\+?[\d\s()-]{7,20}$/.test(phone)) return showMessage(box, 'error', "Telefon raqam notöğri.");
         if (message.length < 5) return showMessage(box, 'error', 'Iltimos, xabaringizni yozing.');
 
         saveLocally('durdona-contact', { name, email, phone, message });
-        showMessage(box, 'success', `Rahmat, ${name}! Xabaringiz qabul qilindi, tez orada bog'lanamiz.`);
+        showMessage(box, 'success', `Rahmat, ${name}! Xabaringiz qabul qilindi, tez orada boğlanamiz.`);
         form.reset();
     });
 }
@@ -403,12 +403,12 @@ function initNewsletter() {
     form.addEventListener('submit', (e) => {
         e.preventDefault();
         const email = input.value.trim().toLowerCase();
-        if (!EMAIL_RE.test(email)) return showMessage(box, 'error', "Email manzil noto'g'ri.");
+        if (!EMAIL_RE.test(email)) return showMessage(box, 'error', "Email manzil notöğri.");
         let subscribed = [];
         try { subscribed = JSON.parse(localStorage.getItem('durdona-newsletter') || '[]').map((s) => s.email); } catch (err) { /* ignore */ }
-        if (subscribed.includes(email)) return showMessage(box, 'success', "Siz allaqachon obuna bo'lgansiz.");
+        if (subscribed.includes(email)) return showMessage(box, 'success', "Siz allaqaçon obuna bölgansiz.");
         saveLocally('durdona-newsletter', { email });
-        showMessage(box, 'success', "Obuna uchun rahmat!");
+        showMessage(box, 'success', "Obuna uçun rahmat!");
         form.reset();
     });
 }
