@@ -1,307 +1,94 @@
-# 🎨 Durdona Gallery | San'atning Eng Go'zal Namunalari
+# 🎨 Durdona Gallery
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![FontAwesome](https://img.shields.io/badge/FontAwesome-6.5.1-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)](https://fontawesome.com/)
+A one-page website for a fictional Uzbek art gallery, built with plain **HTML, CSS and JavaScript** — no framework, no build step, no backend. The interface is in Uzbek (new Latin alphabet).
 
-> **"San'at — bu qalbning ko'zgusi"** | O'zbekistonning eng yaxshi san'at galereyasi
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-![Durdona Gallery Preview](https://via.placeholder.com/1200x630/8b5cf6/ffffff?text=Durdona+Gallery)
+![Desktop hero](screenshots/desktop-hero.webp)
 
-## ✨ Live Demo
+## ✨ Features
 
-🔗 [View Live Demo](https://your-username.github.io/durdonagallery/)
+- **Artworks grid** — 12 artworks rendered from a data array in `script.js`, each with category badge, artist, price and year.
+- **Category filter** — 7 buttons (all + painting, sculpture, miniature, calligraphy, graphics, applied art); the 6 category cards below also apply the filter and scroll back to the grid.
+- **Artwork modal** — opens on click or <kbd>Enter</kbd>, shows the large image, year, size, technique, description and price; closes with <kbd>Esc</kbd>, the × button or a backdrop click and returns focus to the card. "Asar haqida söraş" pre-fills the contact form with the artwork's title.
+- **Exhibitions, artists, testimonials** — 3 upcoming exhibitions, 4 artists and 3 visitor quotes, all rendered from data.
+- **Animated stats** — hero counters (150+, 45+, 25+, 5 000+) count up when they scroll into view; skipped with `prefers-reduced-motion`.
+- **Navigation** — fixed navbar, active link follows the section in view, hamburger menu under 900 px (`aria-expanded`, closes on link or outside click).
+- **Contact form & newsletter** — validated in the browser (name, email, optional phone, message; newsletter detects duplicates). There is no server, so entries are kept in `localStorage` (`durdona-contact`, `durdona-newsletter`) and a confirmation message is shown.
+- **Safe rendering** — every piece of data and user input is inserted with `textContent`, never `innerHTML`.
+- **Responsive** — layouts for desktop, tablet and phones down to 360 px without horizontal scrolling.
 
-## 🎯 Loyiha Haqida
+All gallery content (artworks, artists, quotes, address, phone) is **fictional demo data**. The 12 artwork images are original SVG illustrations made for this repository (`images/artworks/`), so the page needs no external image hosting.
 
-**Durdona Gallery** — bu zamonaviy va interaktiv san'at galereyasi uchun yaratilgan **landing page**. Loyiha O'zbekistonning eng iste'dodli rassomlari va ularning durdona asarlarini dunyoga tanitish maqsadida ishlab chiqilgan.
+## 📸 Screenshots
 
-### Asosiy Maqsadlar:
-- 🖼️ San'at asarlarini onlayn namoyish qilish
-- 🎨 Rassomlar va ularning ijodi haqida ma'lumot berish
-- 📅 Ko'rgazmalar va tadbirlar haqida xabardor qilish
-- 🤝 San'at ixlosmandlari bilan bog'lanish imkoniyati yaratish
+### Desktop (1440 × 900)
 
-## 🚀 Asosiy Xususiyatlar
+| Hero | Artworks + filter |
+|---|---|
+| ![Hero](screenshots/desktop-hero.webp) | ![Artworks](screenshots/desktop-artworks.webp) |
+| **Artwork modal** | **Categories** |
+| ![Modal](screenshots/desktop-modal.webp) | ![Categories](screenshots/desktop-categories.webp) |
+| **Exhibitions** | **Artists** |
+| ![Exhibitions](screenshots/desktop-exhibitions.webp) | ![Artists](screenshots/desktop-artists.webp) |
+| **Testimonials** | **Contact** |
+| ![Testimonials](screenshots/desktop-testimonials.webp) | ![Contact](screenshots/desktop-contact.webp) |
 
-| Xususiyat | Tavsif |
-|-----------|--------|
-| 🎨 **Zamonaviy Elegant Dizayn** | Professional va minimalist interfeys |
-| 📱 **To'liq Responsive** | Barcha qurilmalarda mukammal ko'rinish |
-| 🖼️ **9+ San'at Asari** | Rasm, haykal, miniatyura va xattotlik namunalari |
-| 👨‍🎨 **4+ Taniqli Rassom** | Iste'dodli san'atkorlar haqida ma'lumot |
-| 📅 **3 Ta Ko'rgazma** | Yaqinlashib kelayotgan tadbirlar jadvali |
-| 🏷️ **Interaktiv Filter** | Kategoriyalar bo'yicha asarlarni saralash |
-| 🔍 **Modal Oyna** | Har bir asar haqida batafsil ma'lumot |
-| 📝 **Kontakt Forma** | Galereya bilan bog'lanish imkoniyati |
-| 📧 **Newsletter Obuna** | Yangiliklar va tadbirlardan xabardor bo'lish |
-| 🧭 **Smooth Scroll** | Navigatsiya bilan silliq o'tish |
-| 📊 **Animated Counter** | Statistikalar silliq ortib borishi |
-| 🎭 **Floating Animations** | Interaktiv hover va float effektlar |
+### Mobile (390 × 844)
 
-## 📚 Bo'limlar
+| Hero | Menu | Artworks | Modal | Contact |
+|---|---|---|---|---|
+| ![Mobile hero](screenshots/mobile-hero.webp) | ![Mobile menu](screenshots/mobile-menu.webp) | ![Mobile artworks](screenshots/mobile-artworks.webp) | ![Mobile modal](screenshots/mobile-modal.webp) | ![Mobile contact](screenshots/mobile-contact.webp) |
 
-| Bo'lim | Tavsif |
-|--------|--------|
-| **Hero** | Galereya haqida qisqacha va statistikalar |
-| **About** | Galereya tarixi va afzalliklari |
-| **Artworks** | San'at asarlari galereyasi (filter bilan) |
-| **Categories** | San'at turlari va ularning soni |
-| **Exhibitions** | Yaqinlashib kelayotgan ko'rgazmalar |
-| **Artists** | Rassomlar jamoasi haqida |
-| **Testimonials** | Mehmonlar fikrlari |
-| **Contact** | Galereya manzili va bog'lanish formasi |
-
-## 🖼️ Asarlar Ro'yxati
-
-| № | Asar Nomi | Rassom | Kategoriya | Narx |
-|---|-----------|--------|------------|------|
-| 1 | Samarqand tongi | Alisher Navoiy | Rasm | $2,500 |
-| 2 | Buyuk ipak yo'li | Kamoliddin Behzod | Rasm | $3,800 |
-| 3 | Temur tafakkurda | Jaloliddin Rumi | Haykal | $5,200 |
-| 4 | Navro'z bayrami | Usta Olim | Miniatyura | $1,800 |
-| 5 | Bismillah | Mirzo Muhammadiy | Xattotlik | $4,500 |
-| 6 | Buxoro xotirasi | Zarina Qosimova | Rasm | $2,200 |
-| 7 | Zamonaviy shahar | Dilmurod To'xtayev | Rasm | $1,900 |
-| 8 | Anor | Gulnora Saidova | Rasm | $1,500 |
-| 9 | Alpomish | Sardor Mahmudov | Haykal | $6,000 |
-
-## 👨‍🎨 Rassomlar Jamoasi
-
-| № | Ism | Mutaxassislik | Tajriba |
-|---|-----|---------------|---------|
-| 1 | Alisher Navoiy | Rassom | 20 yil |
-| 2 | Zarina Qosimova | Rassom | 15 yil |
-| 3 | Jaloliddin Rumi | Haykaltarosh | 15 yil |
-| 4 | Usta Olim | Miniatyura ustasi | 30+ yil |
-
-## 🗂️ Kategoriyalar
-
-| Kategoriya | Asarlar soni | Ikonka |
-|------------|--------------|--------|
-| Rasm | 45 | 🎨 |
-| Haykal | 23 | 🗿 |
-| Miniatyura | 38 | 🖼️ |
-| Xattotlik | 29 | ✍️ |
-| Grafika | 31 | ✏️ |
-| Amaliy san'at | 42 | 🏺 |
-
-## 📅 Ko'rgazmalar
-
-| Sana | Tadbir | Manzil |
-|------|--------|--------|
-| 15 Mart | Zamonaviy o'zbek san'ati | Toshkent |
-| 5 Aprel | Miniatyura kechasi | Samarqand |
-| 20 Aprel | Haykaltaroshlik festivali | Buxoro |
-
-## 💬 Mehmonlar Fikrlari
-
-> "Durdona galereyasidagi asarlar hayratlanarli. Har bir tashrifimda yangi kashfiyot qilaman."
-> — **Dilnoza Rahimova**, San'atshunos
-
-> "O'zbekistonning eng yaxshi zamonaviy san'at galereyasi. Rassomlar tanlovi ajoyib."
-> — **Timur Qosimov**, Kollektsioner
-
-## 🛠️ Texnologiyalar
-
-| Texnologiya | Versiya | Qo'llanishi |
-|-------------|---------|-------------|
-| **HTML5** | - | Semantic struktura |
-| **CSS3** | - | Flexbox, Grid, Animations |
-| **JavaScript** | ES6 | DOM manipulyatsiya, Filter, Modal |
-| **Font Awesome** | 6.5.1 | Ikonkalar |
-| **Google Fonts** | - | Inter, Playfair Display shriftlari |
-
-## 🎨 Rang Palitrasi
-
-| Rang | Hex | Qo'llanishi |
-|------|-----|-------------|
-| Binafsha | `#8b5cf6` | Asosiy accent, tugmalar |
-| Pushti binafsha | `#d946ef` | Gradient ikkinchi rang |
-| Oltin | `#f59e0b` | Gradient uchinchi rang |
-| Och bej | `#f5f0eb` | Asosiy fon |
-| Oq | `#ffffff` | Kartochkalar fon |
-| To'q ko'k | `#1a1a2e` | Footer fon |
-| Kulrang | `#666666` | Yordamchi matn |
-
-## 📂 Fayl Tuzilmasi
-```bash 
-html-art-gallery/
-│
-├── index.html # Asosiy HTML fayl
-├── style.css # Stil va animatsiyalar
-├── script.js # JavaScript logika
-├── README.md # Loyiha hujjati
-```
-
-
-## 🚀 Ishga Tushirish
-
-### Lokal Kompyuterda
+## 🚀 Getting started
 
 ```bash
-# 1. Repositoryni klonlash
 git clone https://github.com/Iqbolshoh/html-art-gallery.git
-```
-##  2. Papkaga o'tish
 cd html-art-gallery
-
-## 3. index.html ni brauzerda ochish
-open index.html
-## yoki
-start index.html   # Windows
-## yoki
-python -m http.server 8000   # Local server bilan
-
-## 1. GitHub repository yaratish
-git init
-git add .
-git commit -m "Initial commit: Durdona Gallery landing page"
-
-## 2. Remote qo'shish
-git remote add origin https://github.com/Iqbolshoh/html-art-gallery.git
-
-## 3. Push qilish
-git branch -M main
-git push -u origin main
-
-## 4. GitHub Pages'ni yoqish
- Settings → Pages → Branch: main → / (root) → Save
-
- ## 🔧 Moslashtirish
-
- ## Yangi Asar Qo'shish
-
- script.js dagi artworks massiviga qo'shing:
-
- ```bash
- {
-    id: 10,
-    title: "Asar nomi",
-    artist: "Rassom ismi",
-    category: "painting",  // painting, sculpture, miniature, calligraphy
-    image: "rasm_url",
-    price: "Narxi",
-    year: "Yil",
-    desc: "Asar haqida batafsil ma'lumot"
-}
-```
-## Yangi Kategoriya Qo'shish
-script.js dagi categories massiviga qo'shing:
-```bash
-{
-    id: 7,
-    name: "Yangi kategoriya",
-    icon: "🎭",
-    count: 15
-}
-```
-## Ranglarni O'zgartirish
-style.css dagi gradientlarni o'zgartiring:
-```bash
-.gradient-text {
-    background: linear-gradient(135deg, #YOUR_COLOR_1, #YOUR_COLOR_2);
-}
-
-.btn-primary {
-    background: linear-gradient(135deg, #YOUR_COLOR_1, #YOUR_COLOR_2);
-}
+python3 -m http.server 8000
+# open http://localhost:8000
 ```
 
-## 👨‍💻 Author
+Opening `index.html` directly from disk also works. Fonts (Google Fonts) and icons (Font Awesome 6.5.1, cdnjs) load from a CDN, so they need an internet connection.
 
-**Iqbolshoh Ilhomjonov**
+## 📂 Project structure
 
-🚀 Full-Stack Developer
+```text
+html-art-gallery/
+├── index.html            # Page markup: navbar, hero, sections, modal, footer
+├── style.css             # All styles, responsive breakpoints, animations
+├── script.js             # Data arrays + rendering, filter, modal, counters, forms
+├── images/artworks/      # 12 original SVG artwork illustrations
+├── screenshots/          # README screenshots (WebP)
+└── LICENSE
+```
 
-🌍 Uzbekistan, Samarqand
+## 🔧 Customising
 
-🌐 https://iqbolshoh.uz/
-
-💼 Freelancer & Web Developer
-
-📈 4+ Years of Experience Building Modern Websites
-
----
-
-## ⭐ Support
-
-If you like this project, don't forget to leave a star ⭐ on GitHub. Your support helps motivate the development of more open-source projects.
-
-Thank you for visiting this repository!
-
+- **Add an artwork** — append an object to `artworks` in `script.js` (`title`, `artist`, `category`, `image`, `price`, `year`, `size`, `technique`, `desc`) and put `images/artworks/<image>.svg` next to the others. `category` must be one of the keys in `CATEGORY_LABELS`.
+- **Add a category** — add a key to `CATEGORY_LABELS`, an entry to `categories` (Font Awesome icon + count) and a matching `filter-btn` in `index.html`.
+- **Exhibitions / artists / testimonials** — edit the `exhibitions`, `artists` and `testimonials` arrays.
+- **Colours** — the palette is violet `#8b5cf6`, fuchsia `#d946ef` and amber `#f59e0b` on a warm `#f5f0eb` background, defined directly in `style.css`.
+- **Real form delivery** — replace `saveLocally()` calls in `initContactForm()` / `initNewsletter()` with a `fetch()` to your own endpoint.
 
 ## 📜 License
 
-This project is open-source and available under the **MIT License**.
-
-## 🤝 Contributing
-
-🎯 Contributions are welcome! If you have suggestions or want to enhance the project, feel free to fork the repository and submit a pull request.
+[MIT](LICENSE) © 2026 Iqbolshoh Ilhomjonov
 
 ## 📬 Connect with Me
 
-💬 I love meeting new people and discussing tech, business, and creative ideas. Let’s connect! You can reach me on these platforms:
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://iqbolshoh.uz" target="_blank">
-          <img src="https://img.icons8.com/color/48/domain.png" 
-               height="40" width="40" alt="Website" title="Website" />
-        </a>
-      </td>
-      <td>
-        <a href="mailto:iilhomjonov777@gmail.com" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/gmail.svg"
-               height="40" width="40" alt="Email" title="Email" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/iqbolshoh" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg"
-               height="40" width="40" alt="GitHub" title="GitHub" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.linkedin.com/in/iqbolshoh/" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/linkedin.svg"
-               height="40" width="40" alt="LinkedIn" title="LinkedIn" />
-        </a>
-      </td>
-      <td>
-        <a href="https://t.me/iqbolshoh_777" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/telegram.svg"
-               height="40" width="40" alt="Telegram" title="Telegram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://wa.me/998997799333" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/whatsapp.svg"
-               height="40" width="40" alt="WhatsApp" title="WhatsApp" />
-        </a>
-      </td>
-      <td>
-        <a href="https://instagram.com/iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-               height="40" width="40" alt="Instagram" title="Instagram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://x.com/iqbolshoh_777" target="_blank">
-          <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"
-               height="40" width="40" alt="X" title="X (Twitter)" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.youtube.com/@Iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
-               height="40" width="40" alt="YouTube" title="YouTube" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-
+<p align="center">
+  <a href="https://iqbolshoh.uz"><img src="https://img.shields.io/badge/Website-iqbolshoh.uz-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="mailto:iilhomjonov777@gmail.com"><img src="https://img.shields.io/badge/Email-iilhomjonov777%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="tel:+998997799333"><img src="https://img.shields.io/badge/Phone-%2B998%2099%20779%2093%2033-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"></a>
+  <a href="https://github.com/iqbolshoh"><img src="https://img.shields.io/badge/GitHub-iqbolshoh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/iqbolshoh"><img src="https://img.shields.io/badge/LinkedIn-iqbolshoh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://t.me/+998997799333"><img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://wa.me/998997799333"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="https://instagram.com/iqbolshoh.dev"><img src="https://img.shields.io/badge/Instagram-iqbolshoh.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://x.com/iqbolshoh_dev"><img src="https://img.shields.io/badge/X-iqbolshoh__dev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.youtube.com/@iqbolshoh_dev"><img src="https://img.shields.io/badge/YouTube-iqbolshoh__dev-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+</p>
